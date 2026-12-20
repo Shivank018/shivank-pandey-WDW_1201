@@ -1,0 +1,40 @@
+/* Page styling */
+body {
+    font-family: Arial;
+    margin: 30px;
+    background-color: lightgray;
+}
+
+/* Header styling */
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Table styling */
+table {
+    width: 70%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 8px;
+}
+
+/* Form styling */
+fieldset {
+    width: 60%;
+    margin-top: 20px;
+}
+
+/* Footer styling */
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
